@@ -19,7 +19,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-qa = ["pypdfium2>=4.0", "pillow>=10.0"]
+qa = ["pypdfium2>=4.0", "pillow>=12.3.0"]
 dev = ["pytest>=8.0", "ruff>=0.5"]
 
 [project.scripts]
