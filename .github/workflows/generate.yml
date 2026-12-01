@@ -44,7 +44,7 @@ jobs:
           if [ -n "$AUDIENCE" ]; then args+=(--audience "$AUDIENCE"); fi
           deckgen "${args[@]}"
           for f in out/*.pptx; do deckgen thumbnails "$f" -o "out/thumbs"; done
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: deck
           path: out/
